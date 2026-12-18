@@ -1,0 +1,13 @@
+[Event "US Open"]
+[Site "Pasadena, CA USA"]
+[Date "1983.??.??"]
+[Round "?"]
+[White "Novag Super Constellation (experimental)"]
+[Black "Simon, Jerry"]
+[Result "1-0"]
+[BlackElo "2207"]
+[ECO "A29"]
+[TimeControl "40/9000"]
+[Source "Adam's Computer Chess Pages, 18 June 2012, https://adamsccpages.blogspot.com/2012/06/novag-super-constellation.html"]
+
+{ Reported in 1984 as the first win by a microcomputer over a rated master in tournament play. The machine was a 3 MHz prototype, not the 1984 retail Super Constellation: Personal Computer World and the programmers call it the experimental Super Constellation (32 KB program); Chess Life calls it a 3 MHz Constellation. 2207 is Simon's USCF rating. The blog gives the time control as 40 moves in 2.5 hours and does not say where the score came from. Date and round are not given. } 1. c4 e5 2. Nc3 Nc6 3. Nf3 Nf6 4. g3 d6 5. Bg2 Be6 6. d3 Be7 7. O-O Qc8 8. Qb3 O-O 9. Nd5 Bd8 10. Bg5 Rb8 11. Nxf6+ gxf6 12. Bh6 Re8 13. Qc3 Bh3 14. Rac1 Bxg2 15. Kxg2 Qg4 16. Bd2 f5 17. h3 Qh5 18. e3 Re6 19. d4 e4 20. Ng1 Rg6 21. f3 Bh4 22. Ne2 Bg5 23. Nf4 Bxf4 24. exf4 Re8 25. fxe4 Rxe4 26. Rce1 Re2+ 27. Rf2 Rxf2+ 28. Kxf2 Qxh3 29. Re8+ Kg7 30. d5+ Kh6 31. dxc6 Qh2+ 32. Kf1 Rxg3 33. Be3 Qh1+ 34. Ke2 Qh5+ 35. Kd3 bxc6 36. Qf6+ Qg6 37. Qh4+ Kg7 38. Qd8 Kh6 39. Qxc7 d5 40. Qxa7 dxc4+ 41. Kxc4 Rg2 42. Qd4 Rc2+ 43. Kb3 c5 44. Qd5 Rh2 45. Qxc5 Rh3 46. Kc2 Rh2+ 47. Bd2 Qg2 48. Qf8+ Kh5 49. Qxf7+ Kh4 50. Qe7+ Kh5 51. Qxh7+ Kg4 52. Qg7+ Kf3 53. Qc3+ Kf2 54. Qe3+ Kf1 55. Qe1# 1-0

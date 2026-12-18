@@ -1,0 +1,3 @@
+# Build output
+zig-out*/
+.zig-cache/
