@@ -360,7 +360,7 @@ This repository holds the engine and nothing else. The disassembly, the emulator
 - The history draws on the Chess Programming Wiki, Mike Watters's chesscomputeruk.com, Hein Veldhuis's archive of period magazines and the other sources listed in [`background/SuperConstellationHistory.md`](background/SuperConstellationHistory.md). The pieces in the diagram are Colin M.L. Burnett's, from python-chess.
 - The rewrite is by **Steve Maughan**, 2026. The time manager is taken from his engine Juggernaut, and the method from the sibling projects [Cyrus IS Chess](https://github.com/stevemaughan/Cyrus-IS-Chess) and [MChess Pro 8](https://github.com/stevemaughan/MChess-Pro-8.0-UCI-Compatible).
 
-**Licence.** The rewrite is free for any non-commercial purpose, under the [PolyForm Noncommercial License 1.0.0](LICENSE): © 2026 Steve Maughan. It is based on the Novag Super Constellation program, © 1982 David Kittinger and © 1984 Novag Industries Ltd. The licence covers the rewrite only, and grants no right in the original program or its opening book.
+**Licence.** The rewrite is free for any non-commercial purpose, under the [PolyForm Noncommercial License 1.0.0](LICENSE): © 2026 Steve Maughan. It is based on the Novag Super Constellation program, © David Kittinger and © Novag Industries Ltd. The licence covers the rewrite only, and grants no right in the original program or its opening book.
 
 ## Feedback
 
